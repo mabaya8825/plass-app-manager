@@ -1,0 +1,23 @@
+[
+  {
+    "name": "PLASS Journal",
+    "id": "plass-journal",
+    "description": "Digital library, audiobooks and videos",
+    "icon": "📚",
+    "url": "https://mabaya8825.github.io/plass-journal/"
+  },
+  {
+    "name": "PLASS Open Wall",
+    "id": "plass-open-wall",
+    "description": "Articles, discussions and useful knowledge",
+    "icon": "💬",
+    "url": "https://mabaya8825.github.io/plass-open-wall/"
+  },
+  {
+    "name": "PLASS Piano Tutorial",
+    "id": "plass-piano-tutorial",
+    "description": "Interactive piano lessons",
+    "icon": "🎹",
+    "url": "https://mabaya8825.github.io/plass-piano-tutorial/"
+  }
+]
