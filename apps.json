@@ -38,5 +38,13 @@
     "icon": "📐",
     "url": "https://mabaya8825.github.io/plass-math/",
     "defaultPage": "welcome"
+  },
+  {
+    "name": "PLASS Stock Market",
+    "id": "plass-stock-market",
+    "description": "Historical portfolio simulations, comparative reports and sector analysis",
+    "icon": "📈",
+    "url": "https://mabaya8825.github.io/plass-app-manager/stock-market/",
+    "defaultPage": "welcome"
   }
 ]
