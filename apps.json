@@ -19,5 +19,19 @@
     "description": "Interactive piano lessons",
     "icon": "🎹",
     "url": "https://mabaya8825.github.io/plass-piano-tutorial/"
+  },
+  {
+    "name": "PLASS Case Files",
+    "id": "plass-case-files",
+    "description": "Real-world cases in healthcare, justice, forensics, engineering, business and computing",
+    "icon": "🔎",
+    "url": "https://mabaya8825.github.io/plass-case-files/"
+  },
+  {
+    "name": "PLASS Math",
+    "id": "plass-math",
+    "description": "Interactive math problems from pre-algebra to advanced mathematics",
+    "icon": "📐",
+    "url": "https://mabaya8825.github.io/plass-math/"
   }
 ]
