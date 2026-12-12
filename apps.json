@@ -44,7 +44,7 @@
     "id": "plass-stock-market",
     "description": "Historical portfolio simulations, comparative reports and sector analysis",
     "icon": "📈",
-    "url": "https://mabaya8825.github.io/plass-app-manager/stock-market/",
+    "url": "https://mabaya8825.github.io/plass-stock-market/",
     "defaultPage": "welcome"
   }
 ]
