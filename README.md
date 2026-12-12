@@ -29,3 +29,7 @@ Use four categories: Warm-ups, Children, Songs, Classical Instrumental. Add exac
 
 ### Initial piano library minimum
 Establish at least 20 authentic, distinct, verified lessons in each of Children, Songs and Classical Instrumental (60 total excluding Warm-ups). Each must contain at least 17 actual playable notes, preferably a complete melody or coherent documented classical section. Audit existing lessons and replace invented or inadequate pieces; no artificial padding, duplicate melodies or filler. Prioritize filling the initial minimum immediately; daily additions of one per category continue thereafter.
+
+## PLASS Math — owner-curated video journal
+
+PLASS Math is Michelle Abaya’s personal mathematics video journal, not an AI-generated problem bank. Its source is the Google Drive PLASS Math folder; use real topic folders, a single-column video feed, and the PLASS Journal navigation style. Do not generate math questions or schedule daily content additions. Preserve original videos and their folder organization.
