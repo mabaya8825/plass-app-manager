@@ -4,34 +4,39 @@
     "id": "plass-journal",
     "description": "Digital library, audiobooks and videos",
     "icon": "📚",
-    "url": "https://mabaya8825.github.io/plass-journal/"
+    "url": "https://mabaya8825.github.io/plass-journal/",
+    "defaultPage": "welcome"
   },
   {
     "name": "PLASS Open Wall",
     "id": "plass-open-wall",
     "description": "Articles, discussions and useful knowledge",
     "icon": "💬",
-    "url": "https://mabaya8825.github.io/plass-open-wall/"
+    "url": "https://mabaya8825.github.io/plass-open-wall/",
+    "defaultPage": "welcome"
   },
   {
     "name": "PLASS Piano Tutorial",
     "id": "plass-piano-tutorial",
     "description": "Interactive piano lessons",
     "icon": "🎹",
-    "url": "https://mabaya8825.github.io/plass-piano-tutorial/"
+    "url": "https://mabaya8825.github.io/plass-piano-tutorial/",
+    "defaultPage": "welcome"
   },
   {
     "name": "PLASS Case Files",
     "id": "plass-case-files",
     "description": "Real-world cases in healthcare, justice, forensics, engineering, business and computing",
     "icon": "🔎",
-    "url": "https://mabaya8825.github.io/plass-case-files/"
+    "url": "https://mabaya8825.github.io/plass-case-files/",
+    "defaultPage": "welcome"
   },
   {
     "name": "PLASS Math",
     "id": "plass-math",
     "description": "Interactive math problems from pre-algebra to advanced mathematics",
     "icon": "📐",
-    "url": "https://mabaya8825.github.io/plass-math/"
+    "url": "https://mabaya8825.github.io/plass-math/",
+    "defaultPage": "welcome"
   }
 ]
