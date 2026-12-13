@@ -4,14 +4,13 @@ Owner: Michelle Abaya. Applies to all existing and future PLASS apps and recurri
 ## Read before creating or modifying an app
 Use PLASS Journal as the design reference: light, clean, mobile-first, collapsible menu, one row per navigation label, single-column face cards on content pages, details only after selection. No content cards inside the menu. Support portrait and landscape where appropriate.
 
-## Mandatory navigation
-- Home
-- App-specific categories (individual menu rows)
-- Get the App: working PWA installation, manifest and icons; explain browser-specific installation when necessary.
-- Share This App: dedicated page with the app's own QR code, verified URL and copy-link control.
-- PLASS App Manager: dedicated page with ecosystem introduction, central directory QR code, verified URL, open-directory link and copy-link control.
-- About Me: Michelle Abaya ownership, PLASS branding and verified official YouTube channel.
-
+## Mandatory navigation — exactly four universal templates
+- Welcome (first; app-specific primary entry button).
+- App-specific functional pages (individual menu rows).
+- Share This App: one dedicated page combining the current app QR code, verified URL, copy/open link, and PWA installation button or browser-specific instructions.
+- PLASS Apps: one dedicated page combining the central PLASS App Manager QR code, verified URL, copy/open link, and installation flow (open manager to install it).
+- About Me: one dedicated page identifying Michelle Abaya as owner and creator, showing the verified official YouTube channel URL and Go to Channel link.
+No separate Get the App, Install App, QR, or PLASS App Manager navigation entries; no floating panels. Reuse common page components where practical. Preserve app-specific features and the manager launch exception.
 
 ## Welcome page primary action
 Every app must open to Home / Welcome on each fresh launch or reload. Place exactly one prominent full-width, mobile-friendly primary action button at the bottom of the Welcome page, modeled on PLASS AI Break Room's Enter Break Room button. Use an app-specific label and route directly to an existing primary content tab, using its normal navigation handler. Keep the menu and all other features intact. PLASS App Manager (the app list/directory) is exempt and must continue opening directly to its app list. Verify the button and fresh-launch behavior before declaring deployment complete.
