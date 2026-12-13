@@ -12,6 +12,10 @@ Use PLASS Journal as the design reference: light, clean, mobile-first, collapsib
 - PLASS App Manager: dedicated page with ecosystem introduction, central directory QR code, verified URL, open-directory link and copy-link control.
 - About Me: Michelle Abaya ownership, PLASS branding and verified official YouTube channel.
 
+
+## Welcome page primary action
+Every app must open to Home / Welcome on each fresh launch or reload. Place exactly one prominent full-width, mobile-friendly primary action button at the bottom of the Welcome page, modeled on PLASS AI Break Room's Enter Break Room button. Use an app-specific label and route directly to an existing primary content tab, using its normal navigation handler. Keep the menu and all other features intact. PLASS App Manager (the app list/directory) is exempt and must continue opening directly to its app list. Verify the button and fresh-launch behavior before declaring deployment complete.
+
 ## Architecture and content
 Prefer Google Drive for growing content libraries and GitHub for code and deployment. Separate content from UI. Preserve existing content, avoid duplicates and filler, verify accuracy and licensing. Never expose credentials. Avoid mandatory registration unless essential; support offline use where practical.
 
