@@ -12,6 +12,9 @@ Use PLASS Journal as the design reference: light, clean, mobile-first, collapsib
 - About Me: one dedicated page identifying Michelle Abaya as owner and creator, showing the verified official YouTube channel URL and Go to Channel link.
 No separate Get the App, Install App, QR, or PLASS App Manager navigation entries; no floating panels. Reuse common page components where practical. Preserve app-specific features and the manager launch exception.
 
+## Universal page action styling
+Style Open App, Copy Link, Install App, Install PLASS App Manager and Go to YouTube Channel as consistent mobile-friendly buttons with matching borders, padding, typography and minimum 44px touch targets. Keep raw URLs as clickable text links; never place a bare underlined action beside a button. Allow wrapping on narrow screens.
+
 ## Welcome page primary action
 Every app must open to Home / Welcome on each fresh launch or reload. Place exactly one prominent full-width, mobile-friendly primary action button at the bottom of the Welcome page, modeled on PLASS AI Break Room's Enter Break Room button. Use an app-specific label and route directly to an existing primary content tab, using its normal navigation handler. Keep the menu and all other features intact. PLASS App Manager (the app list/directory) is exempt and must continue opening directly to its app list. Verify the button and fresh-launch behavior before declaring deployment complete.
 
