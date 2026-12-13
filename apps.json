@@ -46,5 +46,12 @@
     "icon": "📈",
     "url": "https://mabaya8825.github.io/plass-stock-market/",
     "defaultPage": "welcome"
+  },
+  {
+    "name": "PLASS AI Break Room",
+    "id": "plass-ai-break-room",
+    "description": "Read-only fictional AI workplace parody, with character conversations and a daily archive",
+    "icon": "🤖",
+    "url": "https://mabaya8825.github.io/plass-ai-break-room/"
   }
 ]
