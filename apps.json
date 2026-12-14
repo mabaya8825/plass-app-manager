@@ -53,5 +53,13 @@
     "description": "Read-only fictional AI workplace parody, with character conversations and a daily archive",
     "icon": "🤖",
     "url": "https://mabaya8825.github.io/plass-ai-break-room/"
+  },
+  {
+    "name": "PLASS Mersenne Primes",
+    "id": "plass-mersenne-math-artworks",
+    "description": "Explore Mersenne primes through 520 artworks and 10 animations",
+    "icon": "🎨",
+    "url": "https://mabaya8825.github.io/plass-mersenne-math-artworks/",
+    "defaultPage": "welcome"
   }
 ]
