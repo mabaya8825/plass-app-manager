@@ -67,4 +67,21 @@ body header button#menu:focus-visible{outline:2px solid #fff;outline-offset:2px;
 body a.action.plass-action-link,body a.action.plass-action-link:visited,body a.action.plass-action-link:hover,body a.action.plass-action-link:active,body a.action.plass-action-link:focus-visible,body a.plass-action-link,body a.plass-action-link:visited,body a.action,body a.action:visited,body a.btn,body a.btn:visited{color:#335749!important;background:transparent!important;border:1px solid #789588!important;text-decoration:none!important;}
 body a.action.plass-action-link:hover,body a.plass-action-link:hover,body a.action:hover,body a.btn:hover{color:#335749!important;background:#edf3ee!important;}
 </style>
-</html>
+<style id="plass-universal-drawer">
+body #drawer{position:fixed!important;top:0!important;bottom:0!important;left:0!important;right:auto!important;width:min(320px,90vw)!important;max-width:90vw!important;box-sizing:border-box!important;background:#f7faf7!important;padding:18px!important;z-index:10002!important;overflow-y:auto!important;box-shadow:9px 0 32px #13291e24!important}
+body #drawer .drawer-panel{width:100%!important;max-width:100%!important;padding:0!important;background:transparent!important;box-sizing:border-box!important}
+body #drawer :is(h2,.drawer-title,.plass-menu-title){font-size:24px!important;font-weight:700!important;text-transform:none!important;letter-spacing:normal!important;color:#203a30!important;margin:0 0 12px!important}
+body #drawer button{display:block!important;width:100%!important;box-sizing:border-box!important;min-height:40px!important;padding:10px 12px!important;margin:5px 0!important;text-align:left!important;font-size:16px!important;line-height:1.3!important;font-weight:400!important;border:1px solid transparent!important;border-radius:8px!important;background:#fff!important;color:#335749!important;box-shadow:none!important}
+body #drawer button:is(.active,.selected,[aria-current="page"],[aria-pressed="true"],.plass-current){background:transparent!important;border-color:#789588!important;font-weight:600!important;color:#335749!important}
+body #drawer hr{display:none!important}
+body #plassDrawerBackdrop{position:fixed;inset:0;background:#14251e77;z-index:10001}
+body #plassDrawerBackdrop[hidden]{display:none!important}
+body header button:is(#menu,#menuToggle,#menuButton){background:#426b59!important;color:#fff!important}
+</style><script>
+(()=>{const d=document.querySelector("#drawer");if(!d)return;const toggle=document.querySelector('header button:is(#menu,#menuToggle,#menuButton)');const backdrop=document.createElement('div');backdrop.id='plassDrawerBackdrop';backdrop.hidden=true;document.body.append(backdrop);
+const heading=d.querySelector('.drawer-title,h2');if(heading){if(!heading.closest('#collections'))heading.textContent='Menu';}else{const h=document.createElement('h2');h.className='plass-menu-title';h.textContent='Menu';d.prepend(h);}
+const visible=()=>!d.hidden&&!d.classList.contains('hidden')&&getComputedStyle(d).display!=='none';
+const sync=()=>{backdrop.hidden=!visible();};const close=()=>{if(visible())toggle?.click();sync();};backdrop.onclick=close;document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});new MutationObserver(sync).observe(d,{attributes:true,attributeFilter:['hidden','class','style']});sync();
+const mark=b=>{d.querySelectorAll('.plass-current').forEach(x=>x.classList.remove('plass-current'));b?.classList.add('plass-current');};mark([...d.querySelectorAll('button')].find(b=>/^(welcome|home \/ welcome|app catalog)$/i.test(b.textContent.trim())));d.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!/^(back|close)/i.test(b.textContent.trim()))mark(b);});
+})();
+</script></html>
