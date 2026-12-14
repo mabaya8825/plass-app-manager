@@ -88,4 +88,10 @@ const visible=()=>!d.hidden&&!d.classList.contains('hidden')&&getComputedStyle(d
 const sync=()=>{backdrop.hidden=!visible();};const close=()=>{if(visible())toggle?.click();sync();};backdrop.onclick=close;document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});new MutationObserver(sync).observe(d,{attributes:true,attributeFilter:['hidden','class','style']});sync();
 const mark=b=>{d.querySelectorAll('.plass-current').forEach(x=>x.classList.remove('plass-current'));b?.classList.add('plass-current');};mark([...d.querySelectorAll('button')].find(b=>/^(welcome|home \/ welcome|app catalog)$/i.test(b.textContent.trim())));d.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!/^(back|close)/i.test(b.textContent.trim()))mark(b);});
 })();
-</script></html>
+</script>
+<style id="plass-drawer-final-priority">
+html body #drawer#drawer button:not(#keys button):not(.reaction):not([data-reaction]){background:#fff!important;color:#335749!important;border:1px solid transparent!important;min-height:39px!important;height:auto!important;padding:9px 12px!important;margin:4px 0!important;font-size:15px!important;line-height:1.25!important;font-weight:400!important;box-shadow:none!important;border-radius:8px!important}
+html body #drawer#drawer button:not(#keys button):not(.reaction):not([data-reaction]):is(.active,.selected,[aria-current="page"],[aria-pressed="true"],.plass-current){background:transparent!important;border-color:#789588!important;font-weight:600!important}
+html body #drawer#drawer>small{display:none!important}
+html body #drawer#drawer button[hidden],html body #drawer#drawer button.hidden,html body #drawer#drawer button[style*="display:none"],html body #drawer#drawer button[style*="display: none"]{display:none!important}
+</style></html>
