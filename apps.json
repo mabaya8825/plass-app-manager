@@ -6,7 +6,7 @@
     "icon": "📚",
     "url": "https://mabaya8825.github.io/plass-journal/",
     "defaultPage": "welcome",
-    "category": ""
+    "category": "Uncategorized"
   },
   {
     "name": "PLASS Math",
@@ -24,7 +24,7 @@
     "icon": "📈",
     "url": "https://mabaya8825.github.io/plass-stock-market/",
     "defaultPage": "welcome",
-    "category": ""
+    "category": "Simulations"
   },
   {
     "name": "PLASS Mersenne Primes",
@@ -60,7 +60,7 @@
     "icon": "🃏",
     "url": "https://mabaya8825.github.io/plass-poker-tutorial/",
     "defaultPage": "welcome",
-    "category": "Games Tutorial"
+    "category": "Games"
   },
   {
     "name": "PLASS Chess Tutorial",
@@ -69,7 +69,7 @@
     "icon": "♞",
     "url": "https://mabaya8825.github.io/plass-chess-tutorial/",
     "defaultPage": "welcome",
-    "category": "Games Tutorial"
+    "category": "Games"
   },
   {
     "name": "PLASS Open Wall",
@@ -78,7 +78,7 @@
     "icon": "💬",
     "url": "https://mabaya8825.github.io/plass-open-wall/",
     "defaultPage": "welcome",
-    "category": "Community"
+    "category": "Community / Social"
   },
   {
     "name": "PLASS AI Break Room",
@@ -86,7 +86,7 @@
     "description": "Read-only fictional AI workplace parody, with character conversations and a daily archive",
     "icon": "🤖",
     "url": "https://mabaya8825.github.io/plass-ai-break-room/",
-    "category": "Community"
+    "category": "Community / Social"
   },
   {
     "id": "plass-world-history",
