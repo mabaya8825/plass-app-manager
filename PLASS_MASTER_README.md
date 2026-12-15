@@ -30,13 +30,21 @@ Every app must open to Home / Welcome on each fresh launch or reload. Place exac
 ## Architecture and content
 Prefer Google Drive for growing content libraries and GitHub for code and deployment. Separate content from UI. Preserve existing content, avoid duplicates and filler, verify accuracy and licensing. Never expose credentials. Avoid mandatory registration unless essential; support offline use where practical.
 
+## Master application registry — native Google Sheets
+- The single authoritative application directory is [PLASS Application Registry](https://docs.google.com/spreadsheets/d/14Mt0S4wxu7pnN_4s78GysqjSCVD_a5n6Smuvf5Xf8Qk/edit), tab `Apps`, in the Google Drive folder PLASS App Manager (folder ID: 1wNcR7iY_LXWoy3vKmRgW2e-RY6-yEu6V).
+- Register every new PLASS app and edit existing app metadata directly in this native Google Sheet. Do not create or maintain an Excel/XLSX duplicate registry. The old Excel registry was moved to Trash.
+- Preserve columns A:G: App ID, App Name, Description, Icon, App URL, Default Page, Category. Use unique App IDs and verified URLs. Category options: Uncategorized, Education & Learning, Games, Community / Social, Simulations. Blank categories default to Uncategorized.
+- GitHub is for source code and deployment. The existing apps.json is a temporary live dependency and may remain as a generated offline fallback after synchronization; it must not become a separately maintained master registry. Until live synchronization is verified, preserve compatibility with the existing directory.
+- The manager directory landing page must offer All Apps and By Categories; derive category counts and membership from the registry. Preserve existing app detail, QR, installation and navigation features.
+- Prefer native Google Sheets over Excel for ongoing editable PLASS databases. Keep private message boards and moderation data separate from public directory data. Verify the exact native spreadsheet ID before recurring or manual updates.
+
 ## Release checklist
 - [ ] Read this canonical README.
 - [ ] Match PLASS Journal content design and PLASS Stock Market navigation drawer.
 - [ ] Verify PWA installation, both QR codes, links and copy controls.
 - [ ] Verify ownership and YouTube information.
 - [ ] Test mobile and desktop layouts and applicable landscape views.
-- [ ] Register new app in central PLASS App Manager.
+- [ ] Register new app directly in the native PLASS Application Registry Google Sheet; verify its category and live directory listing.
 - [ ] Verify live deployment and existing functionality.
 - [ ] Apply these standards to recurring updates; do not claim completion until verified.
 
