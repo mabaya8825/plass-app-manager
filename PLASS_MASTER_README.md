@@ -41,3 +41,7 @@ Prefer Google Drive for growing content libraries and GitHub for code and deploy
 - [ ] Apply these standards to recurring updates; do not claim completion until verified.
 
 Maintain this file as the authoritative standard. Existing apps should be brought into compliance without removing their unique features.
+
+
+## Universal Connections page
+Every PLASS app must provide a Connections navigation entry opening a dedicated in-app page, never a popup or modal. Preserve the regular header and navigation menu. Show applicable service checks, error details, a Reconnect button, and last checked time in Pacific Time. Retry failed checks without deleting offline data. Selecting another navigation entry leaves the Connections page. Only report services actually tested.
