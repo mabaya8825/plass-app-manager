@@ -105,5 +105,14 @@
     "url": "https://mabaya8825.github.io/plass-riemann/",
     "defaultPage": "welcome",
     "category": "Education & Learning"
+  },
+  {
+    "id": "plass-collatz",
+    "name": "PLASS Collatz",
+    "description": "Interactive Collatz sequences, Mersenne prime trajectories and stopping-time analysis",
+    "icon": "📉",
+    "url": "https://mabaya8825.github.io/plass-collatz/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
