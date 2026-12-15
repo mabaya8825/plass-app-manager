@@ -38,6 +38,14 @@ Prefer Google Drive for growing content libraries and GitHub for code and deploy
 - The manager directory landing page must offer All Apps and By Categories; derive category counts and membership from the registry. Preserve existing app detail, QR, installation and navigation features.
 - Prefer native Google Sheets over Excel for ongoing editable PLASS databases. Keep private message boards and moderation data separate from public directory data. Verify the exact native spreadsheet ID before recurring or manual updates.
 
+## Google Drive folder organization — mandatory
+- Never create, upload, import, copy, or leave loose files directly in My Drive root. The root must contain folders only.
+- Before creating any file, identify and verify its destination folder and pass that folder ID explicitly. Reuse the existing app-specific folder; create an appropriately named folder first only if needed.
+- Store standalone Google Apps Script projects in `PLASS GSCRIPTS`. Keep private analytics, moderation, credentials, and other restricted data in appropriate restricted folders under `PLASS Private`; do not broaden sharing permissions to organize files.
+- Store native Google Sheets, documents, media, exports, backups and temporary persistent files in the appropriate app or purpose-specific folder (using subfolders where useful). Never use My Drive root as a fallback, even for recurring tasks.
+- If an API creates an item at root by default, move it into the verified destination immediately and confirm the parent folder. If the move cannot be verified, report the issue rather than claiming completion. Preserve the original file ID and access settings when moving an existing item.
+- Verify that no newly created loose file remains in My Drive root after each task.
+
 ## Release checklist
 - [ ] Read this canonical README.
 - [ ] Match PLASS Journal content design and PLASS Stock Market navigation drawer.
@@ -46,6 +54,7 @@ Prefer Google Drive for growing content libraries and GitHub for code and deploy
 - [ ] Test mobile and desktop layouts and applicable landscape views.
 - [ ] Register new app directly in the native PLASS Application Registry Google Sheet; verify its category and live directory listing.
 - [ ] Verify live deployment and existing functionality.
+- [ ] Verify all new Google Drive files are in their intended folders; no loose files in My Drive root.
 - [ ] Apply these standards to recurring updates; do not claim completion until verified.
 
 Maintain this file as the authoritative standard. Existing apps should be brought into compliance without removing their unique features.
