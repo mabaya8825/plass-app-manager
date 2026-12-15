@@ -87,5 +87,14 @@
     "icon": "🤖",
     "url": "https://mabaya8825.github.io/plass-ai-break-room/",
     "category": "Community"
+  },
+  {
+    "id": "plass-world-history",
+    "name": "PLASS World History",
+    "description": "Explore world history through maps, historical events and regional timelines",
+    "icon": "🌍",
+    "url": "https://mabaya8825.github.io/plass-world-history/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
