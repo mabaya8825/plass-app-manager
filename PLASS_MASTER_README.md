@@ -53,3 +53,8 @@ Maintain this file as the authoritative standard. Existing apps should be brough
 
 ## Universal Connections page
 Every PLASS app must provide a Connections navigation entry opening a dedicated in-app page, never a popup or modal. Preserve the regular header and navigation menu. Show applicable service checks, error details, a Reconnect button, and last checked time in Pacific Time. Retry failed checks without deleting offline data. Selecting another navigation entry leaves the Connections page. Only report services actually tested.
+
+## Message Board standard
+Provide an optional dedicated Message Board page for eligible public content apps. App Manager is excluded from the new-board audit (retain its existing board); Community / Social apps, Insights, Backend and Analytics are excluded. Use one native Google Sheet per board with Posts, Comments and Settings tabs matching the existing Poker board schema. Register each app slug in the shared backend server allowlist; never accept arbitrary spreadsheet IDs from clients. Seed new boards with three labeled sample posts and three labeled sample comments per post; no recurring sample generation. Load all posts by default, offer a date index listing only dates with posts and counts, and support posting and commenting without reactions. Use Pacific Time, 120-character titles, 300-character messages/comments, and the existing private moderation and archive rules (backup at 9,000 rows, limit 10,000). Verify the live feed and comment counts after deployment.
+
+New board registry entries: `plass-chess-tutorial` and `plass-world-history` are registered in `plass-backend/open-wall/Code.js` under `MESSAGE_BOARD_IDS_`, the authoritative backend mapping. Include these apps in daily moderation.
