@@ -96,5 +96,14 @@
     "url": "https://mabaya8825.github.io/plass-world-history/",
     "defaultPage": "welcome",
     "category": "Education & Learning"
+  },
+  {
+    "id": "plass-riemann",
+    "name": "PLASS Riemann",
+    "description": "Interactive zeta plots, critical strip, zeros and prime number visualizations",
+    "icon": "ζ",
+    "url": "https://mabaya8825.github.io/plass-riemann/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
