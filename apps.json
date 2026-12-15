@@ -15,7 +15,7 @@
     "icon": "📐",
     "url": "https://mabaya8825.github.io/plass-math/",
     "defaultPage": "welcome",
-    "category": ""
+    "category": "Math"
   },
   {
     "name": "PLASS Stock Market",
@@ -33,7 +33,7 @@
     "icon": "🎨",
     "url": "https://mabaya8825.github.io/plass-mersenne-math-artworks/",
     "defaultPage": "welcome",
-    "category": ""
+    "category": "Math"
   },
   {
     "name": "PLASS Piano Tutorial",
@@ -104,7 +104,7 @@
     "icon": "ζ",
     "url": "https://mabaya8825.github.io/plass-riemann/",
     "defaultPage": "welcome",
-    "category": "Education & Learning"
+    "category": "Math"
   },
   {
     "id": "plass-collatz",
@@ -113,6 +113,6 @@
     "icon": "📉",
     "url": "https://mabaya8825.github.io/plass-collatz/",
     "defaultPage": "welcome",
-    "category": "Education & Learning"
+    "category": "Math"
   }
 ]
