@@ -61,5 +61,13 @@
     "icon": "🎨",
     "url": "https://mabaya8825.github.io/plass-mersenne-math-artworks/",
     "defaultPage": "welcome"
+  },
+  {
+    "name": "PLASS Chess Tutorial",
+    "id": "plass-chess-tutorial",
+    "description": "Interactive chess lessons from beginner to advanced, with illustrated boards and move highlights",
+    "icon": "♞",
+    "url": "https://mabaya8825.github.io/plass-chess-tutorial/",
+    "defaultPage": "welcome"
   }
 ]
