@@ -160,5 +160,41 @@
     "url": "https://mabaya8825.github.io/plass-retail-atlas/",
     "defaultPage": "welcome",
     "category": "Education & Learning"
+  },
+  {
+    "id": "plass-animal-atlas",
+    "name": "PLASS Animal Atlas",
+    "description": "Explore animal species worldwide",
+    "icon": "♧",
+    "url": "https://mabaya8825.github.io/PLASS-Animal-Atlas/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
+  },
+  {
+    "id": "plass-botanical-atlas",
+    "name": "PLASS Botanical Atlas",
+    "description": "Explore plants, flowers, fruits and trees",
+    "icon": "❧",
+    "url": "https://mabaya8825.github.io/PLASS-Botanical-Atlas/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
+  },
+  {
+    "id": "plass-automotive",
+    "name": "PLASS Automotive",
+    "description": "Explore car brands, models and specifications",
+    "icon": "🚗",
+    "url": "https://mabaya8825.github.io/plass-automotive/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
+  },
+  {
+    "id": "plass-space-atlas",
+    "name": "PLASS Space Atlas",
+    "description": "Explore space programs worldwide",
+    "icon": "🚀",
+    "url": "https://mabaya8825.github.io/plass-space-atlas/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
