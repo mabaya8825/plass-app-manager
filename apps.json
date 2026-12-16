@@ -114,5 +114,14 @@
     "url": "https://mabaya8825.github.io/plass-collatz/",
     "defaultPage": "welcome",
     "category": "Math"
+  },
+  {
+    "id": "plass-restaurant-simulator",
+    "name": "PLASS Restaurant Simulator",
+    "description": "Explore a fictional upscale restaurant through live receipts, payroll, assets, loans, and financial history",
+    "icon": "🍽️",
+    "url": "https://mabaya8825.github.io/plass-restaurant-simulator/",
+    "defaultPage": "welcome",
+    "category": "Simulations"
   }
 ]
