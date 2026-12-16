@@ -1,7 +1,7 @@
 [
   {
-    "name": "PLASS Journal",
     "id": "plass-journal",
+    "name": "PLASS Journal",
     "description": "Digital library, audiobooks and videos",
     "icon": "📚",
     "url": "https://mabaya8825.github.io/plass-journal/",
@@ -9,8 +9,8 @@
     "category": "Uncategorized"
   },
   {
-    "name": "PLASS Math",
     "id": "plass-math",
+    "name": "PLASS Math",
     "description": "Michelle Abaya’s personal mathematics video journal, experiments and visualizations",
     "icon": "📐",
     "url": "https://mabaya8825.github.io/plass-math/",
@@ -18,8 +18,8 @@
     "category": "Math"
   },
   {
-    "name": "PLASS Stock Market",
     "id": "plass-stock-market",
+    "name": "PLASS Stock Market",
     "description": "Historical portfolio simulations, comparative reports and sector analysis",
     "icon": "📈",
     "url": "https://mabaya8825.github.io/plass-stock-market/",
@@ -27,8 +27,8 @@
     "category": "Simulations"
   },
   {
-    "name": "PLASS Mersenne Primes",
     "id": "plass-mersenne-math-artworks",
+    "name": "PLASS Mersenne Primes",
     "description": "Explore Mersenne primes through 520 artworks and 10 animations",
     "icon": "🎨",
     "url": "https://mabaya8825.github.io/plass-mersenne-math-artworks/",
@@ -36,8 +36,8 @@
     "category": "Math"
   },
   {
-    "name": "PLASS Piano Tutorial",
     "id": "plass-piano-tutorial",
+    "name": "PLASS Piano Tutorial",
     "description": "Interactive piano lessons",
     "icon": "🎹",
     "url": "https://mabaya8825.github.io/plass-piano-tutorial/",
@@ -45,8 +45,8 @@
     "category": "Education & Learning"
   },
   {
-    "name": "PLASS Case Files",
     "id": "plass-case-files",
+    "name": "PLASS Case Files",
     "description": "Real-world cases in healthcare, justice, forensics, engineering, business and computing",
     "icon": "🔎",
     "url": "https://mabaya8825.github.io/plass-case-files/",
@@ -54,8 +54,8 @@
     "category": "Education & Learning"
   },
   {
-    "name": "PLASS Poker Tutorial",
     "id": "plass-poker-tutorial",
+    "name": "PLASS Poker Tutorial",
     "description": "Poker rules, hands and strategy lessons",
     "icon": "🃏",
     "url": "https://mabaya8825.github.io/plass-poker-tutorial/",
@@ -63,8 +63,8 @@
     "category": "Games"
   },
   {
-    "name": "PLASS Chess Tutorial",
     "id": "plass-chess-tutorial",
+    "name": "PLASS Chess Tutorial",
     "description": "Interactive chess lessons from beginner to advanced, with illustrated boards and move highlights",
     "icon": "♞",
     "url": "https://mabaya8825.github.io/plass-chess-tutorial/",
@@ -72,8 +72,8 @@
     "category": "Games"
   },
   {
-    "name": "PLASS Open Wall",
     "id": "plass-open-wall",
+    "name": "PLASS Open Wall",
     "description": "Articles, discussions and useful knowledge",
     "icon": "💬",
     "url": "https://mabaya8825.github.io/plass-open-wall/",
@@ -81,11 +81,12 @@
     "category": "Community / Social"
   },
   {
-    "name": "PLASS AI Break Room",
     "id": "plass-ai-break-room",
+    "name": "PLASS AI Break Room",
     "description": "Read-only fictional AI workplace parody, with character conversations and a daily archive",
     "icon": "🤖",
     "url": "https://mabaya8825.github.io/plass-ai-break-room/",
+    "defaultPage": "welcome",
     "category": "Community / Social"
   },
   {
@@ -123,5 +124,41 @@
     "url": "https://mabaya8825.github.io/plass-restaurant-simulator/",
     "defaultPage": "welcome",
     "category": "Simulations"
+  },
+  {
+    "id": "plass-coffee-empire",
+    "name": "PLASS Coffee Empire",
+    "description": "Build and expand a coffee shop empire through business management and financial simulation",
+    "icon": "☕",
+    "url": "https://mabaya8825.github.io/plass-coffee-empire/",
+    "defaultPage": "welcome",
+    "category": "Simulations"
+  },
+  {
+    "id": "plass-education-atlas",
+    "name": "PLASS Education Atlas",
+    "description": "Explore educational institutions worldwide through historical timelines, maps and country filters",
+    "icon": "🎓",
+    "url": "https://mabaya8825.github.io/plass-education-atlas/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
+  },
+  {
+    "id": "plass-world-transit",
+    "name": "PLASS World Transit",
+    "description": "Explore airports, railways, seaports, border crossings and global transportation networks",
+    "icon": "🚆",
+    "url": "https://mabaya8825.github.io/plass-world-transit/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
+  },
+  {
+    "id": "plass-retail-atlas",
+    "name": "PLASS Retail Atlas",
+    "description": "Explore retail chains, store locations and geographic footprints using collected location data",
+    "icon": "🛍️",
+    "url": "https://mabaya8825.github.io/plass-retail-atlas/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
