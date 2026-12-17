@@ -187,5 +187,14 @@
     "url": "https://mabaya8825.github.io/plass-space-atlas/",
     "defaultPage": "welcome",
     "category": "Education & Learning"
+  },
+  {
+    "id": "plass-ai-podcast",
+    "name": "PLASS AI Podcast",
+    "description": "AI roundtable conversations on World, Innovation, Culture, Life and Ideas.",
+    "icon": "🎙️",
+    "url": "https://mabaya8825.github.io/plass-ai-podcast/",
+    "defaultPage": "welcome",
+    "category": "Community / Social"
   }
 ]
