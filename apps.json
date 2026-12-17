@@ -126,15 +126,6 @@
     "category": "Simulations"
   },
   {
-    "id": "plass-coffee-empire",
-    "name": "PLASS Coffee Empire",
-    "description": "Build and expand a coffee shop empire through business management and financial simulation",
-    "icon": "☕",
-    "url": "https://mabaya8825.github.io/plass-coffee-empire/",
-    "defaultPage": "welcome",
-    "category": "Simulations"
-  },
-  {
     "id": "plass-education-atlas",
     "name": "PLASS Education Atlas",
     "description": "Explore educational institutions worldwide through historical timelines, maps and country filters",
