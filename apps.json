@@ -45,15 +45,6 @@
     "category": "Education & Learning"
   },
   {
-    "id": "plass-case-files",
-    "name": "PLASS Case Files",
-    "description": "Real-world cases in healthcare, justice, forensics, engineering, business and computing",
-    "icon": "🔎",
-    "url": "https://mabaya8825.github.io/plass-case-files/",
-    "defaultPage": "welcome",
-    "category": "Education & Learning"
-  },
-  {
     "id": "plass-poker-tutorial",
     "name": "PLASS Poker Tutorial",
     "description": "Poker rules, hands and strategy lessons",
