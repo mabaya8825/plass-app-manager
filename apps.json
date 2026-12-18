@@ -187,5 +187,14 @@
     "url": "https://mabaya8825.github.io/plass-ai-podcast/",
     "defaultPage": "welcome",
     "category": "Community / Social"
+  },
+  {
+    "id": "plass-human-anatomy",
+    "name": "PLASS Human Anatomy",
+    "description": "Explore the human body through 3D anatomical images, animations and educational descriptions.",
+    "icon": "🧍",
+    "url": "https://mabaya8825.github.io/plass-human-anatomy/",
+    "defaultPage": "welcome",
+    "category": "Education & Learning"
   }
 ]
