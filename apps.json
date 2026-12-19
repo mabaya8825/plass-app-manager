@@ -205,5 +205,14 @@
     "url": "https://mabaya8825.github.io/plass-adventure/",
     "defaultPage": "welcome",
     "category": "Games"
+  },
+  {
+    "id": "plass-life-simulator",
+    "name": "PLASS Life Simulator",
+    "description": "Live a lifetime of education, careers, relationships, family and business decisions.",
+    "icon": "👤",
+    "url": "https://mabaya8825.github.io/plass-life-simulator/",
+    "defaultPage": "welcome",
+    "category": "Games"
   }
 ]
