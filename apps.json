@@ -196,5 +196,14 @@
     "url": "https://mabaya8825.github.io/plass-human-anatomy/",
     "defaultPage": "welcome",
     "category": "Education & Learning"
+  },
+  {
+    "id": "plass-adventure",
+    "name": "PLASS Adventure",
+    "description": "Explore Emerald Valley, jump across platforms, collect coins and reach the finish flag.",
+    "icon": "🎮",
+    "url": "https://mabaya8825.github.io/plass-adventure/",
+    "defaultPage": "welcome",
+    "category": "Games"
   }
 ]
