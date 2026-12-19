@@ -214,5 +214,14 @@
     "url": "https://mabaya8825.github.io/plass-life-simulator/",
     "defaultPage": "welcome",
     "category": "Games"
+  },
+  {
+    "id": "plass-beyond-earth",
+    "name": "PLASS Beyond Earth",
+    "description": "Explore seven worlds, manage resources, build colonies and reach the stars.",
+    "icon": "♄",
+    "url": "https://mabaya8825.github.io/plass-beyond-earth/",
+    "defaultPage": "welcome",
+    "category": "Games"
   }
 ]
